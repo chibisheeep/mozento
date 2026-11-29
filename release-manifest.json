@@ -1,10 +1,10 @@
 {
   "packageName": "com.mozento.app",
-  "versionCode": 636,
-  "versionName": "2.1.79",
-  "updateUrl": "https://github.com/chibisheeep/mozento/releases/download/release-v2.1.79-636/mozento-release.apk",
-  "releaseNotes": "Release build f792e64",
+  "versionCode": 637,
+  "versionName": "2.1.80",
+  "updateUrl": "https://github.com/chibisheeep/mozento/releases/download/release-v2.1.80-637/mozento-release.apk",
+  "releaseNotes": "Release build 93b7364",
   "backupRequired": true,
   "backupReason": "此版本涉及資料庫 schema/migration、破壞性資料操作或備份設定變更，更新前請先備份。",
-  "publishedAt": "2026-11-28T12:52:30Z"
+  "publishedAt": "2026-11-29T09:12:29Z"
 }
