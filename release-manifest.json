@@ -1,10 +1,10 @@
 {
   "packageName": "com.mozento.app",
-  "versionCode": 638,
-  "versionName": "2.1.81",
-  "updateUrl": "https://github.com/chibisheeep/mozento/releases/download/release-v2.1.81-638/mozento-release.apk",
-  "releaseNotes": "Release build 21f3ad0",
+  "versionCode": 639,
+  "versionName": "2.1.82",
+  "updateUrl": "https://github.com/chibisheeep/mozento/releases/download/release-v2.1.82-639/mozento-release.apk",
+  "releaseNotes": "Release build caf16e5",
   "backupRequired": false,
   "backupReason": "",
-  "publishedAt": "2026-11-29T11:27:59Z"
+  "publishedAt": "2026-12-01T11:22:01Z"
 }
